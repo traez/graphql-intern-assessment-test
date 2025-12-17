@@ -1,2 +1,4 @@
-.eslintrc.json
-app\StateProvider.tsx
+
+
+
+npx create-next-app gospelkick-web-developer-app
